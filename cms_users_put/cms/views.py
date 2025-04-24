@@ -25,7 +25,7 @@ def manage_post(request, llave):
     if not request.user.is_authenticated:
         return render(request, "cms/NotAllowed.html")
     valor = request.POST['contenido']
-    add_contenido(request, llave, valor)
+    add_contenido(llave, valor)
     return manage_get(request, llave)
 
 
@@ -41,11 +41,11 @@ def manage_put(request, llave):
     if not request.user.is_authenticated:
         return render(request, "cms/NotAllowed.html")
     valor = request.body.decode('utf-8')
-    add_contenido(request, llave, valor)
+    add_contenido(llave, valor)
     return manage_get(request, llave)
 
 
-def add_contenido(request, llave, valor):
+def add_contenido(llave, valor):
     try:
         obj = Contenido.objects.get(clave=llave)
         obj.valor = valor
