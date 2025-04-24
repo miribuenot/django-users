@@ -1,0 +1,81 @@
+/* estilos.css */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff9eb;
+    color: black;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+h1 {
+    background-color: #ff99cc;
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+}
+h2 {
+    color: #d63384;
+}
+form {
+    background: #ffccff;
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+}
+input[type="text"] {
+    padding: 8px;
+    border: 1px solid #d63384;
+    border-radius: 5px;
+    width: 80%;
+    max-width: 300px;
+    margin: 5px 0;
+}
+input[type="submit"] {
+    background-color: #d63384;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+input[type="submit"]:hover {
+    background-color: #b3226a;
+}
+ul {
+    list-style: none;
+    padding: 0;
+}
+li {
+    background: #ffe5fd;
+    margin: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    display: inline-block;
+    width: 80%;
+    max-width: 400px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+a, .logout {
+    color: #d63384;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+form.logout {
+    background: rgba(255, 204, 255, 0); /* Fondo transparente */
+    padding: 0px; /* Sin relleno */
+    border-radius: 0px; /* Sin bordes redondeados */
+    display: inline-block; /* Para que esté en la misma línea */
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2); /* Sombra */
+}
+
+form.logout button {
+    background: none; /* Eliminar el fondo */
+    border: none; /* Eliminar borde */
+    color: inherit; /* Heredar color del texto */
+    font: inherit; /* Heredar fuente del texto */
+    cursor: pointer; /* Mostrar el cursor tipo puntero */
+}

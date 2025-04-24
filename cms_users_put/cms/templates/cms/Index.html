@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CMS</title>
+    {% load static %}
+    <link rel="icon" href="{% static 'favicon.png' %}" type="image/png">
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+</head>
+<body>
+     {%  if user.is_authenticated %}
+        <p>Logged in as {{user.username}}</p>
+            <form class="logout" action="{% url 'logout' %}" method="post">
+                {% csrf_token %}
+                <button class="logout" type="submit">Logout</button>
+            </form>
+     {%  else %}
+         <p>Not logged in.<a href="/admin/login/">Login</a></p>
+     {%  endif %}
+     <br>
+     <h1>Bienvenido al servidor</h1>
+     <br>
+</body>
+</html>
